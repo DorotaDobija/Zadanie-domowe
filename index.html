@@ -4,10 +4,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Moja strona internetowa</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
   </head>
-  <body>
+  <body class="container">
     <header>
-      <nav>
+      <nav class="page-nav elem_stl">
         <a href="./index.html">Strona główna</a>
         <a href="./o_nas/index.html">O nas</a>
         <a href="./kontakt/index.html">Kontakt</a>
@@ -16,28 +21,52 @@
 
     <main>
       <section>
-        <h1>Moja strona internetowa</h1>
+        <h1 class="header_stl">Moja strona internetowa</h1>
         <p>
-          <strong>Lorem ipsum dolor</strong> sit amet consectetur adipisicing
-          elit. Ea ratione perspiciatis id itaque velit sed, quis tempore
-          necessitatibus autem. Consequatur, modi adipisci maxime temporibus
-          aperiam asperiores laboriosam est doloremque optio.
+          <span class="elem_stl">Lorem ipsum dolor</span> sit amet consectetur
+          adipisicing elit. Ea ratione perspiciatis id itaque velit sed, quis
+          tempore necessitatibus autem. Consequatur, modi adipisci maxime
+          temporibus aperiam asperiores laboriosam est doloremque optio.
         </p>
       </section>
 
       <section>
-        <h2>Krótki opis tego co znajdziesz na mojej stronie</h2>
+        <h2 class="header_stl">
+          Krótki opis tego co znajdziesz na mojej stronie
+        </h2>
         <p>
-          <strong>Lorem ipsum dolor</strong> sit amet consectetur adipisicing
-          elit. Ea ratione perspiciatis id itaque velit sed, quis tempore
-          necessitatibus autem. Consequatur, modi adipisci maxime temporibus
-          aperiam asperiores laboriosam est doloremque optio.
+          <span class="elem_stl">Lorem ipsum dolor</span> sit amet consectetur
+          adipisicing elit. Ea ratione perspiciatis id itaque velit sed, quis
+          tempore necessitatibus autem. Consequatur, modi adipisci maxime
+          temporibus aperiam asperiores laboriosam est doloremque optio.
         </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Tytuł 1</th>
+              <th>Tytuł 2</th>
+              <th>Tytuł 3</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Wiersz 1</td>
+              <td>Wiersz 1</td>
+              <td>Wiersz 1</td>
+            </tr>
+            <tr>
+              <td>Wiersz 2</td>
+              <td>Wiersz 2</td>
+              <td>Wiersz 2</td>
+            </tr>
+          </tbody>
+        </table>
       </section>
     </main>
 
-    <footer>
-      <h3>Tutaj jest stopka strony</h3>
+    <footer class="footer">
+      <h3 class="header_stl">Tutaj jest stopka strony</h3>
     </footer>
   </body>
 </html>
