@@ -4,12 +4,17 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>RWD</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
   </head>
 
   <body>
-    <header>
-      <img src="https://placehold.co/80x80" alt="szary kwadrat" />
-      <nav>
+    <header class="container navBox">
+      <img src="https://placehold.co/80x80" alt="szary kwadrat" class="img80" />
+      <nav class="navLink">
         <p>Lorem ipsum</p>
         <p>Lorem ipsum</p>
         <p>Lorem ipsum</p>
@@ -18,103 +23,139 @@
     </header>
 
     <main>
-      <!-- 3x blok -->
-      <section>
-        <img src="https://placehold.co/800x200" alt="szary kwadrat" />
+      <img src="https://placehold.co/800x200" alt="szary kwadrat" />
+
+      <section class="container">
+        <section>
+          <div class="boxOf3">
+            <div class="oneOfBox">
+              <img src="https://placehold.co/200x100" alt="szary kwadrat" />
+              <p class="tekstBox">
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fugiat
+                consequuntur reiciendis quos cum inventore facilis sequi, nihil
+                assumenda ab praesentium laudantium ullam voluptas tempora quae,
+                repudiandae deserunt a est mollitia.
+              </p>
+              <div class="buttonBox">
+                <p class="detailsBox">szczegóły</p>
+                <p class="buyBox">kup</p>
+              </div>
+            </div>
+          </div>
+          <div class="boxOf3">
+            <div class="oneOfBox">
+              <img src="https://placehold.co/200x100" alt="szary kwadrat" />
+              <p class="tekstBox">
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fugiat
+                consequuntur reiciendis quos cum inventore facilis sequi, nihil
+                assumenda ab praesentium laudantium ullam voluptas tempora quae,
+                repudiandae deserunt a est mollitia.
+              </p>
+              <div class="buttonBox">
+                <p class="detailsBox">szczegóły</p>
+                <p class="buyBox">kup</p>
+              </div>
+            </div>
+          </div>
+          <div class="boxOf3">
+            <div class="oneOfBox">
+              <img src="https://placehold.co/200x100" alt="szary kwadrat" />
+              <p class="tekstBox">
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fugiat
+                consequuntur reiciendis quos cum inventore facilis sequi, nihil
+                assumenda ab praesentium laudantium ullam voluptas tempora quae,
+                repudiandae deserunt a est mollitia.
+              </p>
+              <div class="buttonBox">
+                <p class="detailsBox">szczegóły</p>
+                <p class="buyBox">kup</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
         <div>
-          <img src="https://placehold.co/200x100" alt="szary kwadrat" />
-          <p>
+          <img src="https://placehold.co/300x150" alt="szary kwadrat" />
+          <p class="tekstBox">
             Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fugiat
             consequuntur reiciendis quos cum inventore facilis sequi, nihil
             assumenda ab praesentium laudantium ullam voluptas tempora quae,
-            repudiandae deserunt a est mollitia.
+            repudiandae deserunt a est mollitia. Lorem ipsum dolor sit amet
+            consectetur adipisicing elit. Perspiciatis autem delectus nisi
+            inventore ipsam? Illo, officia deserunt. Sunt est officia
+            voluptates, neque, ratione a repudiandae quos cumque possimus alias
+            sint! Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+            Ipsum repudiandae laboriosam itaque, possimus error id voluptatibus
+            ab voluptatem fugiat nostrum quasi voluptatum nesciunt cumque earum
+            dolorem, sint dicta! Odit, eligendi.
           </p>
-          <div>szczegóły</div>
-          <div>kup</div>
         </div>
-        <div>
-          <img src="https://placehold.co/200x100" alt="szary kwadrat" />
-          <p>
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fugiat
-            consequuntur reiciendis quos cum inventore facilis sequi, nihil
-            assumenda ab praesentium laudantium ullam voluptas tempora quae,
-            repudiandae deserunt a est mollitia.
-          </p>
-          <div>szczegóły</div>
-          <div>kup</div>
-        </div>
-        <div>
-          <img src="https://placehold.co/200x100" alt="szary kwadrat" />
-          <p>
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fugiat
-            consequuntur reiciendis quos cum inventore facilis sequi, nihil
-            assumenda ab praesentium laudantium ullam voluptas tempora quae,
-            repudiandae deserunt a est mollitia.
-          </p>
-          <div>szczegóły</div>
-          <div>kup</div>
-        </div>
-      </section>
-      <div>
-        <img src="https://placehold.co/300x150" alt="szary kwadrat" />
+        <section>
+          <div class="boxOf2">
+            <img src="https://placehold.co/100x100" alt="szary kwadrat" />
+            <p>
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fugiat
+              consequuntur reiciendis quos cum inventore facilis sequi, nihil
+              assumenda ab praesentium laudantium ullam voluptas tempora quae,
+              repudiandae deserunt a est mollitia.
+            </p>
+          </div>
+          <div class="boxOf2">
+            <img src="https://placehold.co/100x100" alt="szary kwadrat" />
+            <p>
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fugiat
+              consequuntur reiciendis quos cum inventore facilis sequi, nihil
+              assumenda ab praesentium laudantium ullam voluptas tempora quae,
+              repudiandae deserunt a est mollitia.
+            </p>
+          </div>
+        </section>
+        <section>
+          <img
+            src="https://placehold.co/400x400"
+            alt="szary kwadrat"
+            class="img400"
+          />
+          <img
+            src="https://placehold.co/400x400"
+            alt="szary kwadrat"
+            class="img400"
+          />
+        </section>
         <p>
           Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fugiat
           consequuntur reiciendis quos cum inventore facilis sequi, nihil
           assumenda ab praesentium laudantium ullam voluptas tempora quae,
-          repudiandae deserunt a est mollitia. Lorem ipsum dolor sit amet
-          consectetur adipisicing elit. Perspiciatis autem delectus nisi
-          inventore ipsam? Illo, officia deserunt. Sunt est officia voluptates,
-          neque, ratione a repudiandae quos cumque possimus alias sint! Lorem
-          ipsum dolor sit amet consectetur, adipisicing elit. Ipsum repudiandae
-          laboriosam itaque, possimus error id voluptatibus ab voluptatem fugiat
-          nostrum quasi voluptatum nesciunt cumque earum dolorem, sint dicta!
-          Odit, eligendi.
+          repudiandae deserunt a est mollitia.
         </p>
-      </div>
-      <section>
-        <div>
-          <img src="https://placehold.co/100x100" alt="szary kwadrat" />
-          <p>
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fugiat
-            consequuntur reiciendis quos cum inventore facilis sequi, nihil
-            assumenda ab praesentium laudantium ullam voluptas tempora quae,
-            repudiandae deserunt a est mollitia.
-          </p>
-        </div>
-        <div>
-          <img src="https://placehold.co/100x100" alt="szary kwadrat" />
-          <p>
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fugiat
-            consequuntur reiciendis quos cum inventore facilis sequi, nihil
-            assumenda ab praesentium laudantium ullam voluptas tempora quae,
-            repudiandae deserunt a est mollitia.
-          </p>
-        </div>
       </section>
-      <img src="https://placehold.co/400x400" alt="szary kwadrat" />
-      <img src="https://placehold.co/400x400" alt="szary kwadrat" />
-      <p>
-        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fugiat
-        consequuntur reiciendis quos cum inventore facilis sequi, nihil
-        assumenda ab praesentium laudantium ullam voluptas tempora quae,
-        repudiandae deserunt a est mollitia.
-      </p>
     </main>
-    <footer>
-      <div>
-        <a href="#"></a>
-        <a href="#"></a>
-        <a href="#"></a>
-      </div>
-      <div>
-        <a href="#">Lorem ipsum</a>
-        <a href="#">Lorem ipsum</a>
-        <a href="#">Lorem ipsum</a>
-      </div>
-      <div>
-        <a href="#">Lorem ipsum</a>
-        <a href="#">Lorem ipsum</a>
-        <a href="#">Lorem ipsum</a>
+    <footer class="container footer">
+      <div class="footerLinksBox">
+        <div class="footerLinksBox">
+          <a href="#">Lorem ipsum</a>
+          <a href="#">Lorem ipsum</a>
+          <a href="#">Lorem ipsum</a>
+          <a href="#">Lorem ipsum</a>
+        </div>
+        <div class="footerLinksBox">
+          <a href="#">Lorem ipsum</a>
+          <a href="#">Lorem ipsum</a>
+          <a href="#">Lorem ipsum</a>
+          <a href="#">Lorem ipsum</a>
+        </div>
+        <div class="footerLinksBox">
+          <a href="#">Lorem ipsum</a>
+          <a href="#">Lorem ipsum</a>
+          <a href="#">Lorem ipsum</a>
+          <a href="#">Lorem ipsum</a>
+        </div>
+        <div class="footerLinksBox">
+          <a href="#">Lorem ipsum</a>
+          <a href="#">Lorem ipsum</a>
+          <a href="#">Lorem ipsum</a>
+          <a href="#">Lorem ipsum</a>
+        </div>
       </div>
       <p>Autor strony: Jan Kowalski</p>
     </footer>
