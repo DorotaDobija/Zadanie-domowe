@@ -1,0 +1,49 @@
+:root {
+    --main-color: mediumorchid;
+    --font-bold: 600;
+}
+
+.container {
+    margin: 10px;
+}
+
+.page-nav a {
+    text-decoration: none;
+    color: var(--main-color);
+    font-weight: var(--font-bold);
+    font-size: large;
+    padding: 8px;
+}
+
+.page-nav a:hover {
+    color: blueviolet;
+}
+
+table {
+    border: black solid 2px;
+    border-radius: 8px;
+    padding: 5px;
+}
+
+table td {
+    padding: 5px;
+}
+
+th {
+    font-size: large;
+    color: var(--main-color);
+    font-weight: var(--font-bold);
+}
+
+.elem_stl {
+color: var(--main-color);
+font-weight: var(--font-bold);
+}
+
+
+.header_stl {
+    background-color: var(--main-color);
+    color: white;
+    border-radius: 8px;
+    padding: 10px;
+}
